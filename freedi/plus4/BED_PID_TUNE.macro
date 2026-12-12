@@ -1,0 +1,6 @@
+# Bed PID tuning
+# For more information, see https://www.klipper3d.org/Config_checks.html#calibrate-pid-settings
+[gcode_macro BED_PID_TUNE]
+description: "Perform PID tuning for the bed heater"
+gcode:
+    PID_CALIBRATE HEATER=heater_bed TARGET=80                                                                   ; PID tune the bed

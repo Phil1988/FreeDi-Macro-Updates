@@ -1,0 +1,10 @@
+# Happy Hare's own print bookends (MMU_PRINT_START / MMU_PRINT_END). Without them Happy Hare only
+# detects a print by itself, and that can take minutes (after heating): until then it does not
+# watch its gate sensors, and a gate running out goes unnoticed up into the toolhead. Only sent
+# with an active Happy Hare, so the macros load and run on printers without one, on v2's Klipper too.
+[gcode_macro _FREEDI_MMU_PRINT_START]
+description: Tell an active Happy Hare that a print starts
+gcode:
+    {% if 'mmu' in printer and printer.mmu.enabled %}
+        MMU_PRINT_START
+    {% endif %}

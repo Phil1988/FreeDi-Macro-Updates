@@ -1,0 +1,11 @@
+# Filament runout sensor enable/disable
+[gcode_macro M8029]
+gcode:
+     {% if params.D is defined %}
+       {% if (params.D|int)==1 %} 
+        SET_FILAMENT_SENSOR SENSOR=filament ENABLE=1
+       {% endif %}
+       {% if (params.D|int)==0 %} 
+        SET_FILAMENT_SENSOR SENSOR=filament ENABLE=0
+       {% endif %}
+     {% endif %}

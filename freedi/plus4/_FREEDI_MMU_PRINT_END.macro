@@ -1,0 +1,6 @@
+[gcode_macro _FREEDI_MMU_PRINT_END]
+description: Tell an active Happy Hare that a print ended (STATE=complete or cancelled)
+gcode:
+    {% if 'mmu' in printer and printer.mmu.enabled %}
+        MMU_PRINT_END STATE={params.STATE|default("complete")}
+    {% endif %}

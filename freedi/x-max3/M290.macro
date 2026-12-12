@@ -1,0 +1,4 @@
+# Babystep
+[gcode_macro M290]
+gcode:
+   SET_GCODE_OFFSET Z_ADJUST={params.Z}

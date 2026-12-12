@@ -1,0 +1,4 @@
+# Unconditional stop
+[gcode_macro M0]
+gcode:
+    PAUSE

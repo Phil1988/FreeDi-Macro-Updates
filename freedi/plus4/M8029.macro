@@ -1,0 +1,13 @@
+# Filament runout sensor enable/disable (hall sensor and tangle sensor, like QIDI's M8029 for the hall sensor)
+[gcode_macro M8029]
+gcode:
+     {% if params.D is defined %}
+       {% if (params.D|int)==1 %} 
+        ENABLE_FILAMENT_WIDTH_SENSOR                                                                               ; switch hall sensor on, SET_FILAMENT_SENSOR alone does not restart the measurement
+        SET_FILAMENT_SENSOR SENSOR=filament_tangle_sensor ENABLE=1                                                 ; switch tangle sensor on
+       {% endif %}
+       {% if (params.D|int)==0 %} 
+        SET_FILAMENT_SENSOR SENSOR=hall_filament_width_sensor ENABLE=0                                             ; switch hall sensor off, measurement keeps running
+        SET_FILAMENT_SENSOR SENSOR=filament_tangle_sensor ENABLE=0                                                 ; switch tangle sensor off
+       {% endif %}
+     {% endif %}

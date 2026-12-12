@@ -1,0 +1,9 @@
+[gcode_macro _FREEDI_SENSORS_ON]
+description: Switch the filament sensors on again at print start
+# QIDI's slicer profile ends every print with DISABLE_ALL_SENSOR, which keeps both sensors off
+# until Klipper restarts. With Happy Hare active nothing is switched on: FreeDi keeps Klipper's
+# runout sensor off then (a tool change pulls the filament past it and would pause).
+gcode:
+    {% if 'mmu' not in printer or not printer.mmu.enabled %}
+        ENABLE_ALL_SENSOR
+    {% endif %}
