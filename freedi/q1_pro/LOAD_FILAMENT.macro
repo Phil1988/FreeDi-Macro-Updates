@@ -29,6 +29,7 @@ gcode:
         M118 Filament Loaded - Resuming Print...                                                                   ; print message
         RESUME                                                                                                     ; resume print
   {% else %}
+        M400                                                                                                       ; wait for moves to finish
         M104 S0                                                                                                    ; turn off hotend
         M106 S255                                                                                                  ; turn on fan
         TEMPERATURE_WAIT SENSOR=extruder MAXIMUM=80                                                                ; wait for hotend to cool

@@ -2,7 +2,7 @@
   "manifest_version": "2",
   "vendor": "freedi",
   "model": "plus4",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "macros": [
     {
       "macro_name": "SET_PRINT_STATS_INFO",
@@ -166,7 +166,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "74f287c8f7f35dc3e7399952fcd1cef0beaf380c5a499b351fec59fc7df9e032",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "4a6ffc4eb34ff3c826d881483320dddd96bb534ada12358653e8e018d87d13ae"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/G28.macro",
       "category": "Homing modification",
@@ -250,7 +252,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "0d6226f99701a341ce7ece5d3282826604e2a9ee21c59dbc6672a716265bd20f",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "d6b551e83b81524ce4c800928001c9674bbc1f0388c42e75f6c89bcb53d1a54d"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/PRINT_START.macro",
       "category": "Basic Macros",
@@ -262,7 +266,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "6b208f3122f8cde9fe528350eb48262fa49483c9b33c83e521a2f3962953b20f",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "c7ef2ba704235b5f7c302a0bb4653961892efed2e5da6bfebd133dde5896ba1f"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/PRINT_END.macro",
       "category": "Basic Macros",
@@ -298,7 +304,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "ad6d4e76ae49a8bb5a367172c5a05200dd521db5aed4f03d750c5458fac69435",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "4d133f50b227869c16d7831e575347be62c505ac606e4debc391486a08a36307"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/CANCEL_PRINT.macro",
       "category": "Basic Macros",
@@ -319,10 +327,12 @@
     {
       "macro_name": "UNLOAD_FILAMENT",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-19",
       "min_freedi": "3.00",
-      "checksum_sha256": "20b92d617057c74333d5ee23f0e1629618d640cda9f97066b65f70f34f3c8bdb",
-      "previous_checksums": [],
+      "checksum_sha256": "fe954950537f730f2c5b7a1a0984702181f8a7693137bb47960922aa68b9902f",
+      "previous_checksums": [
+        "20b92d617057c74333d5ee23f0e1629618d640cda9f97066b65f70f34f3c8bdb"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/UNLOAD_FILAMENT.macro",
       "category": "Filament Macros",
@@ -331,10 +341,12 @@
     {
       "macro_name": "LOAD_FILAMENT",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-19",
       "min_freedi": "3.00",
-      "checksum_sha256": "c4711ad49a9fc4e5dc78b11b95225287657e01234db623d59ec76bbf3e8c5aee",
-      "previous_checksums": [],
+      "checksum_sha256": "1d257e34dc812307021a809a0df819edd725f13f18031cb6907aa9709e1cf663",
+      "previous_checksums": [
+        "c4711ad49a9fc4e5dc78b11b95225287657e01234db623d59ec76bbf3e8c5aee"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/LOAD_FILAMENT.macro",
       "category": "Filament Macros",
@@ -346,7 +358,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "d4c43f35493fff76a7ba80d378824e498b354a1bdda9fc16975c13391b397959",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "95c45381804c1939fcfc5b7af644e5741771acb55b4fc4a5d3f062c44f503042"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/M8029.macro",
       "category": "Filament Macros",
@@ -514,7 +528,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "9ee51125f731b282460903aff46073552bace9a1ce3a1f48b4ac75541e7c772b",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "8974cba65495dae2b08352bab6adc50fb26a1f0ca4d550ecb070791df6cac00a"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/M204.macro",
       "category": "Tuning Macros",

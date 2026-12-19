@@ -21,7 +21,7 @@ gcode:
   G1 E15 F120                                                                                                      ; feed filament
   G4 P200                                                                                                          ; pause for a short amount of time
   G1 E10 F90                                                                                                       ; feed filament
-  M104 S0                                                                                                          ; turn off hotend
   LEAVE_POOP_SHOOT                                                                                                 ; leave poop shoot
   M400                                                                                                             ; wait for moves to finish
+  M104 S0                                                                                                          ; turn off hotend
   M118 Load Complete!

@@ -13,4 +13,5 @@ gcode:
   G4 P200                                                                                                          ; pause for a short amount of time
   G1 E-50 F300                                                                                                     ; retract slowly the rest of the way
   M400                                                                                                             ; wait for moves to finish
+  M104 S0                                                                                                             ; turn off hotend
   M118 Unload Complete!

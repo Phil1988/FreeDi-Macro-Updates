@@ -2,7 +2,7 @@
   "manifest_version": "2",
   "vendor": "freedi",
   "model": "x-plus3",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "macros": [
     {
       "macro_name": "G28",
@@ -94,7 +94,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "9580ec3199df2689044ea9801c0dc6024de6cbd1fbebcd7ad25505665282f28b",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "eecf14b7b72a0e16cd68f156ce3e108449ec5e442c2182d54fe8b5110ca6ca59"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/x-plus3/PRINT_START.macro",
       "category": "Basic Macros",
@@ -106,7 +108,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "b7fa55aee1f34ce00d178a02a270d5237dcf12ec1a8c1e9bb77ff0f70778691e",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "30fd617e5eab2b2ce291a9be1d5405300781ad9fee11c66f833d4e401be38653"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/x-plus3/PRINT_END.macro",
       "category": "Basic Macros",
@@ -142,7 +146,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "f951a3bd8a5bcd0d2c8ef85c4bcd7f3650dd518d05d3270911d47123d8b49c34",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "306650690be369df44e355dc2c3a970b30c4840c1ac5d9595e6154735ef66e13"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/x-plus3/CANCEL_PRINT.macro",
       "category": "Basic Macros",
@@ -163,10 +169,12 @@
     {
       "macro_name": "UNLOAD_FILAMENT",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-19",
       "min_freedi": "3.00",
-      "checksum_sha256": "3395b45578239987eb4d1b3d55386a8559da0212536396e977756dadfe824cf7",
-      "previous_checksums": [],
+      "checksum_sha256": "0a180475f138349bc2db5f9e1d1e18ac7fc9a19a3fa6b86c116790e96f9c3bf3",
+      "previous_checksums": [
+        "3395b45578239987eb4d1b3d55386a8559da0212536396e977756dadfe824cf7"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/x-plus3/UNLOAD_FILAMENT.macro",
       "category": "Filament Macros",
@@ -175,10 +183,12 @@
     {
       "macro_name": "LOAD_FILAMENT",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-19",
       "min_freedi": "3.00",
-      "checksum_sha256": "eff68405c4d8bea7aa0afda5c0db9483949a305f78d159717863f49ca74cf265",
-      "previous_checksums": [],
+      "checksum_sha256": "f271f8513879f166cdc5c05a7d540990b9f481c568de341562f57db0bb93fd14",
+      "previous_checksums": [
+        "eff68405c4d8bea7aa0afda5c0db9483949a305f78d159717863f49ca74cf265"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/x-plus3/LOAD_FILAMENT.macro",
       "category": "Filament Macros",
@@ -358,7 +368,9 @@
       "version": "2026-12-12",
       "min_freedi": "3.00",
       "checksum_sha256": "9ee51125f731b282460903aff46073552bace9a1ce3a1f48b4ac75541e7c772b",
-      "previous_checksums": [],
+      "previous_checksums": [
+        "8974cba65495dae2b08352bab6adc50fb26a1f0ca4d550ecb070791df6cac00a"
+      ],
       "source_file": "macros.cfg",
       "file": "freedi/x-plus3/M204.macro",
       "category": "Tuning Macros",
