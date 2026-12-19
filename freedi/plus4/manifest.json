@@ -263,16 +263,17 @@
     {
       "macro_name": "PRINT_END",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-19",
       "min_freedi": "3.00",
-      "checksum_sha256": "6b208f3122f8cde9fe528350eb48262fa49483c9b33c83e521a2f3962953b20f",
+      "checksum_sha256": "615ac261b7e4ceecf95af35f94a824eadf6d7aeb8449a4facf6867dcb456be7b",
       "previous_checksums": [
-        "c7ef2ba704235b5f7c302a0bb4653961892efed2e5da6bfebd133dde5896ba1f"
+        "c7ef2ba704235b5f7c302a0bb4653961892efed2e5da6bfebd133dde5896ba1f",
+        "6b208f3122f8cde9fe528350eb48262fa49483c9b33c83e521a2f3962953b20f"
       ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/PRINT_END.macro",
       "category": "Basic Macros",
-      "description": "PRINT_END"
+      "description": "Parameters:"
     },
     {
       "macro_name": "PAUSE",
@@ -301,11 +302,12 @@
     {
       "macro_name": "CANCEL_PRINT",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-19",
       "min_freedi": "3.00",
-      "checksum_sha256": "ad6d4e76ae49a8bb5a367172c5a05200dd521db5aed4f03d750c5458fac69435",
+      "checksum_sha256": "7f5b9bee73806f7611b6790ebbc620533052bdad520261474df998699499e4d4",
       "previous_checksums": [
-        "4d133f50b227869c16d7831e575347be62c505ac606e4debc391486a08a36307"
+        "4d133f50b227869c16d7831e575347be62c505ac606e4debc391486a08a36307",
+        "ad6d4e76ae49a8bb5a367172c5a05200dd521db5aed4f03d750c5458fac69435"
       ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/CANCEL_PRINT.macro",

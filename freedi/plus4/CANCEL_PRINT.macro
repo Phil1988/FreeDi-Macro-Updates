@@ -16,5 +16,5 @@ gcode:
     CLEAR_PAUSE
 
     _FREEDI_MMU_PRINT_END STATE=cancelled
-    PRINT_END
+    PRINT_END KEEP_MOTORS={params.KEEP_MOTORS|default(0)}
     BASE_CANCEL_PRINT
