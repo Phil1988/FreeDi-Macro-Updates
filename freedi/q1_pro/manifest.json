@@ -2,7 +2,7 @@
   "manifest_version": "2",
   "vendor": "freedi",
   "model": "q1_pro",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "macros": [
     {
       "macro_name": "SET_PRINT_STATS_INFO",
@@ -213,11 +213,12 @@
     {
       "macro_name": "PRINT_START",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-23",
       "min_freedi": "3.00",
-      "checksum_sha256": "6d002c5ef372e10587c9ac4fdbfae330e8e77205e2d8c029a2085a77b068fb1d",
+      "checksum_sha256": "d196b33757ebb9a5ec73859ae4e1de915e10867bd953a920d23623e1925e2537",
       "previous_checksums": [
-        "b1b818f804f650d98245e3357c18248593f3daed4acd8fe346d7c6de793011ae"
+        "b1b818f804f650d98245e3357c18248593f3daed4acd8fe346d7c6de793011ae",
+        "6d002c5ef372e10587c9ac4fdbfae330e8e77205e2d8c029a2085a77b068fb1d"
       ],
       "source_file": "macros.cfg",
       "file": "freedi/q1_pro/PRINT_START.macro",

@@ -72,5 +72,10 @@ gcode:
         BED_MESH_CALIBRATE PROFILE=adaptive ADAPTIVE=1                                                             ; Start adaptive meshing
     {% endif %}
 
-    PRIME_NOZZLE hotend_target_temp={hotend_target_temp}
+    # With Happy Hare the slicer loads the first tool after PRINT_START (MMU_START_LOAD_INITIAL_TOOL), so priming here
+    # would turn the extruder without filament and Happy Hare would report a runout (Plus4, Beta 2026-12-22).
+    # Slicer start G-code for box users: PRIME_NOZZLE HOTEND_TARGET_TEMP=... and M109 after the initial load.
+    {% if 'mmu' not in printer or not printer.mmu.enabled or printer.mmu.filament == 'Loaded' %}
+        PRIME_NOZZLE hotend_target_temp={hotend_target_temp}
+    {% endif %}
     M109 S{hotend_target_temp}                                                                                     ; Set and wait for hotend temperature 

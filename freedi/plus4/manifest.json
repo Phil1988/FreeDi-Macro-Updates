@@ -2,7 +2,7 @@
   "manifest_version": "2",
   "vendor": "freedi",
   "model": "plus4",
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "macros": [
     {
       "macro_name": "SET_PRINT_STATS_INFO",
@@ -249,11 +249,12 @@
     {
       "macro_name": "PRINT_START",
       "type": "gcode_macro",
-      "version": "2026-12-12",
+      "version": "2026-12-23",
       "min_freedi": "3.00",
-      "checksum_sha256": "0d6226f99701a341ce7ece5d3282826604e2a9ee21c59dbc6672a716265bd20f",
+      "checksum_sha256": "fb02dd01f5c49df57944cbbf11ef14bb41c84c926cdb17d8bdc6e75983ef9de2",
       "previous_checksums": [
-        "d6b551e83b81524ce4c800928001c9674bbc1f0388c42e75f6c89bcb53d1a54d"
+        "d6b551e83b81524ce4c800928001c9674bbc1f0388c42e75f6c89bcb53d1a54d",
+        "0d6226f99701a341ce7ece5d3282826604e2a9ee21c59dbc6672a716265bd20f"
       ],
       "source_file": "macros.cfg",
       "file": "freedi/plus4/PRINT_START.macro",
